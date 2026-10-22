@@ -349,6 +349,7 @@ public final class TreemapPacker {
         }
     }
 
+    @SuppressWarnings("deprecation") // hasCustomModelData() is the intentional pre-1.21.2 fallback
     private static boolean isCustomNonDurable(ItemStack stack) {
         ItemMeta meta = stack.getItemMeta();
         if (meta == null) return false;

@@ -44,6 +44,7 @@ public final class ItemNameKeyGenerator {
             List.of("ITEM", "FRAME"),
             List.of("BOAT"),
             List.of("RAFT"),
+            List.of("MAP"),
             List.of("MINECART"),
             List.of("BUCKET"),
             List.of("HEAD"),
@@ -61,7 +62,7 @@ public final class ItemNameKeyGenerator {
             "LIGHT_GRAY", "CYAN", "PURPLE", "BLUE", "BROWN", "GREEN", "RED", "BLACK",
             // Wood species
             "OAK", "SPRUCE", "BIRCH", "JUNGLE", "ACACIA", "DARK_OAK", "MANGROVE", "CHERRY",
-            "PALE_OAK", "BAMBOO", "CRIMSON", "WARPED",
+            "PALE_OAK", "POPLAR", "BAMBOO", "CRIMSON", "WARPED",
             // Copper weathering
             "WAXED", "EXPOSED", "WEATHERED", "OXIDIZED",
             // Stone / surface treatment

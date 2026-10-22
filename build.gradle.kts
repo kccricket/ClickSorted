@@ -70,7 +70,7 @@ sourceSets {
 
 dependencies {
     // paper-api is provided by the server at runtime — compile against it but don't bundle it
-    compileOnly("io.papermc.paper:paper-api:26.2.build.+")
+    compileOnly("io.papermc.paper:paper-api:26.3.build.+")
 
     // KcMcLib is a composite-build submodule (see settings.gradle.kts); its classes are bundled
     // into the fat jar via Shadow like any other `implementation` dependency, no relocation needed
@@ -85,18 +85,18 @@ dependencies {
 
     // paper-api must be available at both test compile time and test runtime (integration tests
     // bootstrap the full plugin via MockBukkit). compileOnly is NOT inherited by test scopes in Gradle.
-    testImplementation("io.papermc.paper:paper-api:26.1.2.build.+")
+    testImplementation("io.papermc.paper:paper-api:26.3.build.+")
 
     // Test dependencies
     testImplementation("org.junit.jupiter:junit-jupiter:5.10.2")
     testImplementation("org.mockito:mockito-core:5.11.0")
     testImplementation("org.mockito:mockito-junit-jupiter:5.11.0")
-    testImplementation("org.mockbukkit.mockbukkit:mockbukkit-v26.1.2:4.113.1")
+    testImplementation("org.mockbukkit.mockbukkit:mockbukkit-v26.3:4.118.0")
     // Gradle 9 no longer auto-includes the JUnit Platform launcher; add it explicitly.
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 
     // tools source set: only needs paper-api, for Material/ItemType reflection.
-    "toolsImplementation"("io.papermc.paper:paper-api:26.1.2.build.+")
+    "toolsImplementation"("io.papermc.paper:paper-api:26.3.build.+")
 }
 
 // Emit Java 21 bytecode regardless of the JDK used to compile.
